@@ -1,0 +1,136 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: black;
+  color: white;
+  display: flex;
+  justify-content: center;
+  flex-direction: column;
+  align-items: center;
+  min-height: 100vh;
+  font-family: "DM Sans", sans-serif;
+}
+
+a {
+  color: white;
+  text-decoration: none;
+  font-size: 8px;
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  max-width: 720px;
+  padding: 8px;
+  width: 100%;
+
+}
+
+.fotoSecundaria {
+  height: 50%;
+  width: 100%;
+  object-fit: cover;
+  border-radius: 0px 0 0 100px;
+  transition: all 0.4s;
+}
+
+.fotoPrincipal {
+  height: 100%;
+  width: 40%;
+  object-fit: cover;
+  transition: all 0.4s;
+  filter: saturate(0.5) ;
+}
+
+.fotoPrincipal:hover {
+  filter: none;
+  transform: translate(0px, -50%);
+}
+
+main {
+  display: flex;
+  justify-content: space-between;
+  max-width: 720px;
+  min-height: 450px;
+  gap: 16px;
+  height: 75svh;
+}
+
+footer {
+  display: flex;
+  justify-content: flex-end;
+  gap: 8px;
+  max-width: 720px;
+  font-size: 11px;
+  align-items: center;
+  width: 100%;
+
+}
+
+.block {
+  background-color: #9b855e;
+  height: 50%;
+  width: 100%;
+  border-radius: 100px 0 0 0px;
+  display: flex;
+  justify-content: center;
+  flex-direction: column;
+  align-items: center;
+  padding: 1rem;
+}
+
+@media (hover: hover) {
+  .block {
+    padding: 2rem 3rem;
+  }
+}
+
+.wrapper {
+  display: flex;
+  justify-content: space-between;
+  flex-direction: column;
+  width: 60%;
+  gap: 16px;
+}
+
+.terceiroTitulo {
+  width: 100%;
+}
+
+.sobre {
+  width: 100%;
+  font-size: 0.5rem;
+  text-align: justify;
+}
+
+.titulo {
+  font-family: "DM Serif Display", serif;
+  display: flex;
+  flex-direction: column;
+  gap: -16px;
+}
+
+h2 {
+  color: #9b855e;
+  font-size: 12px;
+  display: flex;
+  justify-content: center;
+}
+
+h1 {
+  font-size: 37px;
+  line-height: 0.9;
+}
+
+.tituloFooter {
+  color: #9b855e;
+  font-size: 32px;
+}
+
+.numero {
+  color: #C1C0A2;
+}
